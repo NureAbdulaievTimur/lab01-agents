@@ -1,0 +1,17 @@
+[project]
+name = "manual-agent"
+version = "0.1.0"
+description = "Manual Observe-Reason-Act-Evaluate AI agent for Interactive Fiction narrative patterns"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

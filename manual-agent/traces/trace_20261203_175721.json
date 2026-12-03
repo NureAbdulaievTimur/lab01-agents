@@ -1,0 +1,22 @@
+{
+  "mode": "agent",
+  "goal": "Що таке інтерактивна фікція як жанр відеоігор?",
+  "final_answer": "Інтерактивна фікція (Interactive Fiction, IF) — це жанр відеоігор та цифрової літератури, у якому сюжет і взаємодія зі світом здебільшого подаються через текст, а гравець впливає на перебіг історії шляхом вибору варіантів дій або введення текстових команд.",
+  "steps": 1,
+  "llm_calls": 1,
+  "stop_reason": "finished",
+  "elapsed_sec": 2.3493,
+  "trace": [
+    {
+      "step": 1,
+      "action": "finish",
+      "arguments": {
+        "answer": "Інтерактивна фікція (Interactive Fiction, IF) — це жанр відеоігор та цифрової літератури, у якому сюжет і взаємодія зі світом здебільшого подаються через текст, а гравець впливає на перебіг історії шляхом вибору варіантів дій або введення текстових команд."
+      },
+      "decision_summary": "The goal is a general question about Interactive Fiction, so I can provide a brief answer directly using finish.",
+      "observation": "FINISH",
+      "error": null,
+      "elapsed_sec": 2.3492
+    }
+  ]
+}
